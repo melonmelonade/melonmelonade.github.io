@@ -1,23 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact — Melanie's Portfolio</title>
+  <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
 
-  
-  
-  <link rel="stylesheet" />
+<div class="top-stickers">
+  <img src="tsumtsum.png" alt="Spider-Man Tsum Tsum front view">
+  <img src="vAOBhTF6.webp" alt="Spider-Man Tsum Tsum side view">
+</div>
 
 <header>
   <h1>Melanie M. Lopez</h1>
-  <p><strong>BS Information Technology Cyber Security</strong><br />
+  <p><strong>BS Information Technology Cyber Security</strong><br>
   <em>William Paterson University — NJ</em></p>
 </header>
 
 <nav>
   <a href="index.html">Home</a>
-  <a href="about.html">About Me</a>
+  <a href="about.html">About</a>
+  <a href="projects.html">Projects</a>
   <a href="resume.html">Resume &amp; CV</a>
   <a href="contact.html">Contact</a>
 </nav>
 
 <main>
-  <section>
+  <section class="has-sticker">
+    <img src="s-l1200.png" alt="Spider-Man Tsum Tsum plush sticker" class="sticker sticker-tr tilt-right">
     <h2>Get in Touch</h2>
     <p>Thank you for visiting my portfolio! Feel free to reach out if you have any questions or opportunities.</p>
     <dl>
@@ -25,13 +37,45 @@
       <dd><a href="mailto:melanieml8516@gmail.com">melanieml8516@gmail.com</a></dd>
       <dt>Location</dt>
       <dd>William Paterson University — NJ</dd>
-      <dt>GitHub / LinkedIn</dt>
-      <dd>probably my github link</dd>
+      <dt>GitHub</dt>
+      <dd><a href="https://github.com/melonmelonade" target="_blank" rel="noopener noreferrer">github.com/melonmelonade</a></dd>
     </dl>
+  </section>
+
+  <section class="has-sticker">
+    <img src="7410034-00_A.png" alt="Spider-Man Tsum Tsum plush sticker" class="sticker sticker-br tilt-soft-left">
+    <h2>Send a Message💖</h2>
+    <form class="contact-form" action="#" method="post">
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" placeholder="Your name" required>
+      </div>
+
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" placeholder="you@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Why." required>
+      </div>
+
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Write here!" required></textarea>
+      </div>
+
+      <button type="submit">♡ Send ♡</button>
+    </form>
   </section>
 </main>
 
 <footer>
-  <p>Copyright © 2026 Melanie Marie Lopez. All rights reserved.<br />
+  <p>Copyright &copy; 2026 Melanie Marie Lopez. All rights reserved.<br>
   Contact: <a href="mailto:melanieml8516@gmail.com">melanieml8516@gmail.com</a></p>
 </footer>
+
+</body>
+</html>
+
